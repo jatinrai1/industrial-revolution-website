@@ -5,7 +5,7 @@
 ## 📝 Descrizione
 Questo repository contiene il codice sorgente di un sito web statico a scopo didattico. Il progetto è stato sviluppato per riassumere e presentare in modo interattivo le cause, gli sviluppi e le conseguenze della **Rivoluzione Industriale**, unendo le competenze di sviluppo web allo studio della storia.
 
-👉 **[Visita il sito web pubblicato qui (Live Demo)](jatinrai1.github.io/industrial-revolution-website/)**
+👉 **[Visita il sito web pubblicato qui (Live Demo)](https://jatinrai1.github.io/industrial-revolution-website/)**
 
 ## 📂 Struttura e Contenuti
 La pagina principale (Home) utilizza un layout a griglia per suddividere l'argomento in tre sotto-pagine di approfondimento:
